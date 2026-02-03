@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Website Thời Trang</title>
+
+    <!-- CSS TRONG -->
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background-color: #111;
+            color: #eee;
+        }
+
+        /* ===== BANNER ===== */
+        .banner {
+            background-color: #000;
+            color: #e60000;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .banner h1 {
+            margin: 0;
+            font-size: 30px;
+        }
+
+        .banner p {
+            margin-top: 8px;
+            font-style: italic;
+            color: #fff;
+        }
+
+        /* ===== MENU ===== */
+        .menu {
+            background-color: #1a1a1a;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .menu a {
+            color: #ff2a2a;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        /* ===== CONTAINER ===== */
+        .container {
+            width: 90%;
+            margin: 20px auto;
+        }
+
+        h2 {
+            color: #ff2a2a;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        /* ===== CARD ===== */
+        .card-box {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .card {
+            width: 30%;
+            background-color: #000;
+            border: 2px solid #c40000;
+            border-radius: 10px;
+            padding: 12px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(255, 0, 0, 0.3);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+            color: #ff2a2a;
+            font-size: 18px;
+            margin: 10px 0;
+        }
+
+        .card p {
+            color: #eee;
+            font-size: 15px;
+        }
+
+        /* ===== TABLE ===== */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #000;
+            margin-top: 30px;
+        }
+
+        th, td {
+            border: 1px solid #c40000;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #c40000;
+            color: white;
+        }
+
+        /* ===== FORM ===== */
+        .form-box {
+            background-color: #000;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+        }
+
+        button {
+            background-color: #c40000;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background-color: #000;
+            color: #aaa;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- BANNER -->
+    <div class="banner">
+        <h1>FASHION STYLE</h1>
+        <p>Thời trang đen đỏ – Cá tính & hiện đại</p>
+    </div>
+
+    <!-- MENU -->
+    <div class="menu">
+        <a href="#">Trang chủ</a>
+        <a href="#">Bộ sưu tập</a>
+        <a href="#">Sản phẩm</a>
+        <a href="#">Liên hệ</a>
+    </div>
+
+    <!-- NỘI DUNG -->
+    <div class="container">
+
+        <h2>Bộ sưu tập nổi bật</h2>
+
+        <!-- CARD -->
+        <div class="card-box">
+
+            <div class="card">
+                <img src="\\192.168.1.115\Bài thực hành lớp 12\WEB_12C1\thuanquang12c1\images\đamo.jpg" alt="Đầm đen đỏ">
+                <h3>Đầm dạ hội đen đỏ</h3>
+                <p>Giá: 1.200.000 VNĐ</p>
+            </div>
+
+            <div class="card">
+                <img src="\\192.168.1.115\Bài thực hành lớp 12\WEB_12C1\thuanquang12c1\images\aoff.jpg" alt="Áo khoác">
+                <h3>Áo khoác streetwear</h3>
+                <p>Giá: 850.000 VNĐ</p>
+            </div>
+
+            <div class="card">
+                <img src="\\192.168.1.115\Bài thực hành lớp 12\WEB_12C1\thuanquang12c1\images\vestden.jpg" alt="Vest nam">
+                <h3>Vest nam cao cấp</h3>
+                <p>Giá: 1.500.000 VNĐ</p>
+            </div>
+
+        </div>
+
+        <!-- BẢNG -->
+        <table>
+            <tr>
+                <th>STT</th>
+                <th>Sản phẩm</th>
+                <th>Giá</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Đầm dạ hội</td>
+                <td>1.200.000 VNĐ</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Áo khoác</td>
+                <td>850.000 VNĐ</td>
+            </tr>
+			<td>3</td>
+                <td>vest</td>
+                <td>1.000.000 VNĐ</td>
+			</tr>
+        </table>
+
+        <!-- FORM -->
+        <div class="form-box">
+            <h2>Góp ý cho chúng tôi</h2>
+            <input type="text" placeholder="Họ và tên">
+            <input type="email" placeholder="Email">
+            <textarea rows="4" placeholder="Nội dung góp ý"></textarea>
+            <button>Gửi góp ý</button>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        © 2026 Website Thời Trang | Thiết kế bởi học sinh
+    </div>
+<!-- ===== THU THẬP GÓP Ý ===== -->
+<div class="form-box">
+
+    <h2>Thu thập góp ý</h2>
+
+    <!-- FORM GÓP Ý -->
+    <input type="text" placeholder="Họ và tên">
+    <input type="email" placeholder="Email">
+    <textarea rows="4" placeholder="Nội dung góp ý"></textarea>
+    <button>Gửi góp ý</button>
+
+    <!-- BẢNG HIỂN THỊ GÓP Ý -->
+    <h2>Danh sách góp ý</h2>
+
+    <table>
+        <tr>
+            <th>STT</th>
+            <th>Họ và tên</th>
+            <th>Email</th>
+            <th>Nội dung góp ý</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Nguyễn Văn A</td>
+            <td>a@gmail.com</td>
+            <td>Website đẹp, giao diện rõ ràng</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Trần Thị B</td>
+            <td>b@gmail.com</td>
+            <td>Màu đen đỏ rất ấn tượng</td>
+        </tr>
+    </table>	
+</div>
+
+</body>
+</html>
